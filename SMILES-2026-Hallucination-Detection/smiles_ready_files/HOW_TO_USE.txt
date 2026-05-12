@@ -1,0 +1,21 @@
+WHAT TO DO FAST
+
+1) Download the official Hallucination Detection repo as ZIP from GitHub.
+2) Unzip it.
+3) Copy these 4 files into that folder and REPLACE existing files when asked:
+   - aggregation.py
+   - probe.py
+   - splitting.py
+   - SOLUTION.md
+4) Open Google Colab or local terminal in the project folder.
+5) Run:
+   pip install -r requirements.txt
+   python solution.py
+6) After the run, check that you have:
+   - results.json
+   - predictions.csv
+7) Upload the whole folder to your public GitHub repo.
+8) In the application form, paste the GitHub repo link.
+9) For predictions.csv link, either upload predictions.csv to the repo and paste its raw GitHub link, or upload it to Google Drive with public access.
+
+IMPORTANT: I cannot run the official model here because the environment has no internet/GPU access. You still need to run python solution.py yourself to produce results.json and predictions.csv.
